@@ -1,4 +1,4 @@
-# ML Algorithms
+# Machine Learning Algorithms
 
 Личный репозиторий для изучения алгоритмов машинного обучения: разбор идеи алгоритма, реализация "с нуля" на NumPy и, где уместно, сравнение со `scikit-learn`.
 
@@ -26,7 +26,8 @@ ml-algorithms/
 
 | Раздел | Алгоритм | Статус |
 |---|---|---|
-| [Supervised / Classification](supervised_learning/README.md) | [SVM](supervised_learning/classification/svm/binary_classification.ipynb) | ✅ |
+| [Supervised / Classification](supervised_learning/README.md) | [Simple Binary Classification](supervised_learning/classification/simple_binary_classification.ipynb) | ✅ |
+| [Supervised / Classification](supervised_learning/README.md) | [SVM](supervised_learning/classification/svm/svm.ipynb) | ✅ |
 | [Supervised / Classification](supervised_learning/README.md) | Logistic Regression | ⬜ |
 | [Supervised / Classification](supervised_learning/README.md) | kNN | ⬜ |
 | [Supervised / Classification](supervised_learning/README.md) | Naive Bayes | ⬜ |
